@@ -13,7 +13,7 @@ Requirements:
 3. Test that your reference worked by adding this line to a new or existing cs source file in your project.
 
 `
-using Apex7000_BillValidator;
+using Apex7000_BillValidator; 
+` 
 
-`
 4. If you don't see any errors or warnings, you are ready to start coding.
