@@ -1,4 +1,4 @@
-_**# Notice!**_ All of these topics are pulled from our [sample app](https://github.com/PyramidTechnologies/netPyramid-RS-232/tree/master/Apex7000_BillValidator_Test). Refer to the source code if you just want to skip the why and how of things.
+_**Notice!**_ All of these topics are pulled from our [sample app](https://github.com/PyramidTechnologies/netPyramid-RS-232/tree/master/Apex7000_BillValidator_Test). Refer to the source code if you just want to skip the why and how of things.
 
 
 Pyramid Technologies C# .NET RS-232 API
